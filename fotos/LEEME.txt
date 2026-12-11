@@ -1,0 +1,8 @@
+# Fotos de núcleos de Mahahual (M1a–M8b)
+
+Composiciones para las ventanas emergentes del mapa del Caribe: escaneo del núcleo (A), log de composición (B) y clave.
+Fuente: archivo de trabajo "Sampling 4 dating Mahahual.docx" (Reef Geoscience Group), imágenes a su resolución nativa;
+material de Islas-Domínguez E.G. (2023), tesis de Maestría, PCML-UNAM.
+
+`originales/` guarda las imágenes A y B tal como están en el .docx, sin recomprimir.
+Correspondencia: M1a = MHA_1A, M1b = MHA_1B, …, M8b = MHA_8B.
